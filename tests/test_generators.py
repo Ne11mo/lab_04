@@ -1,4 +1,4 @@
-from algopack.generators import (
+from src.algopack.generators import (
     duplicates_array,
     nearly_sorted_array,
     random_array,

@@ -1,5 +1,6 @@
 import random
 
+
 def random_array(size: int, seed: int | None = None) -> list[int]:
     if size < 0:
         raise ValueError("Размер должен быть неотрицательным")

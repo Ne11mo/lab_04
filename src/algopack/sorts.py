@@ -4,13 +4,16 @@ def validate_sort_input(array: list, key) -> None:
     if key is not None and not callable(key):
         raise TypeError("Ключ должен быть функцией")
 
+
 def bubble_sort(array: list, key=None) -> list:
     validate_sort_input(array, key)
 
     result = array.copy()
     n = len(array)
     if key is None:
-        key = lambda x: x
+
+        def key(x):
+            return x
 
     for i in range(n - 1):
         swapped = False
@@ -53,7 +56,9 @@ def merge_sort(array: list, key=None) -> list:
 
     result = array.copy()
     if key is None:
-        key = lambda x: x
+
+        def key(x):
+            return x
 
     def recursive(array: list) -> list:
         if len(array) <= 1:
@@ -61,10 +66,9 @@ def merge_sort(array: list, key=None) -> list:
 
         n = len(array)
 
-        left = recursive(array[:n//2])
-        right = recursive(array[n//2:])
+        left = recursive(array[: n // 2])
+        right = recursive(array[n // 2 :])
 
         return merge(left, right, key)
 
     return recursive(result)
-

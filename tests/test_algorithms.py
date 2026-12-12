@@ -1,6 +1,6 @@
 import pytest
 
-from src.algopack.algorithms import fast_pow_iterative, fast_pow_recursive
+from algopack.algorithms import fast_pow_iterative, fast_pow_recursive
 
 pytestmark = pytest.mark.parametrize("power", [fast_pow_recursive, fast_pow_iterative])
 

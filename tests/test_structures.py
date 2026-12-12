@@ -1,6 +1,6 @@
 import pytest
 
-from src.algopack.structures import PriorityQueue
+from algopack.structures import PriorityQueue
 
 
 @pytest.mark.parametrize("method", ["peek", "pop"])

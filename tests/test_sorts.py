@@ -1,6 +1,6 @@
 import pytest
 
-from src.algopack.sorts import bubble_sort, merge_sort
+from algopack.sorts import bubble_sort, merge_sort
 
 pytestmark = pytest.mark.parametrize("sort", [bubble_sort, merge_sort])
 
